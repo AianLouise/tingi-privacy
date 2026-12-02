@@ -66,4 +66,4 @@ If this policy changes, the new version will be posted at this page with a new e
 
 ## Contact
 
-Questions about this policy: aianlouisealfaro03@gmail.com
+Questions about this policy: tingiapp.support@gmail.com
